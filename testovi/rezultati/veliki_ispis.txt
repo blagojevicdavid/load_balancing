@@ -1,0 +1,18 @@
+== veliki
+   LB.exe --ne-salji
+   [UR 579864] poslato=10000/10000, odgovori se ne cekaju, trajanje=0.1 s -> OK
+   maksimum 40 WR u t=40.7 s, svi obradjeni do t=48.8 s, jedan WR od t=88.4 s, trajanje 91 s
+   [OK] broj WR je dostigao 2*PV = 40
+   [OK] WR procesa u sistemu nikad vise od 40 (izmjereno 40)
+   [OK] najvise jedan WR po intervalu
+   [OK] rast samo iznad 80%, gasenje samo ispod 30%
+   [OK] na kraju 1 WR, nikad 0
+   [OK] nema curenja handle-ova (82 prije, 84 poslije)
+   [OK] Ctrl+C: LB zavrsio za 0.3 s, kod 0
+   [OK] nema curenja memorije
+   [OK] nema zaostalih WR procesa
+   primljeno=10000, obradjeno=10000, izgubljeno=0, ostalo u Q=0
+   [OK] primljeno == obradjeno == 10000
+
+REZIME
+  veliki                       PROSAO   92.6 s

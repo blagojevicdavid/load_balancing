@@ -1,0 +1,30 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "LB", "LB\LB.vcxproj", "{4800FBE6-D8A2-5B9E-AD5A-39A75A0C6E69}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "WR", "WR\WR.vcxproj", "{2BCF644E-8226-502F-B624-4C4D2F682259}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "UR", "UR\UR.vcxproj", "{918788F7-2C9B-54D0-9290-9B78AC93517C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4800FBE6-D8A2-5B9E-AD5A-39A75A0C6E69}.Debug|x64.ActiveCfg = Debug|x64
+		{4800FBE6-D8A2-5B9E-AD5A-39A75A0C6E69}.Debug|x64.Build.0 = Debug|x64
+		{4800FBE6-D8A2-5B9E-AD5A-39A75A0C6E69}.Release|x64.ActiveCfg = Release|x64
+		{4800FBE6-D8A2-5B9E-AD5A-39A75A0C6E69}.Release|x64.Build.0 = Release|x64
+		{2BCF644E-8226-502F-B624-4C4D2F682259}.Debug|x64.ActiveCfg = Debug|x64
+		{2BCF644E-8226-502F-B624-4C4D2F682259}.Debug|x64.Build.0 = Debug|x64
+		{2BCF644E-8226-502F-B624-4C4D2F682259}.Release|x64.ActiveCfg = Release|x64
+		{2BCF644E-8226-502F-B624-4C4D2F682259}.Release|x64.Build.0 = Release|x64
+		{918788F7-2C9B-54D0-9290-9B78AC93517C}.Debug|x64.ActiveCfg = Debug|x64
+		{918788F7-2C9B-54D0-9290-9B78AC93517C}.Debug|x64.Build.0 = Debug|x64
+		{918788F7-2C9B-54D0-9290-9B78AC93517C}.Release|x64.ActiveCfg = Release|x64
+		{918788F7-2C9B-54D0-9290-9B78AC93517C}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+EndGlobal

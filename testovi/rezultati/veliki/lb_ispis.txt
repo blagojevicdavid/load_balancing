@@ -1,0 +1,166 @@
+[LB] radi na portu 5059: PV=20, maxWR=40, interval=1000 ms, obrada=100 ms, bez slanja slika
+[LB] Ctrl+C za kraj
+[TA] radnik id=1 povezan (PID 576204)
+[TU] korisnik povezan (soket 324)
+[TM] Q=100%, pokrenut WR, aktivnih=2
+[TA] radnik id=2 povezan (PID 579872)
+[TM] Q=100%, pokrenut WR, aktivnih=3
+[TA] radnik id=3 povezan (PID 578864)
+[TM] Q=100%, pokrenut WR, aktivnih=4
+[TA] radnik id=4 povezan (PID 575204)
+[TM] Q=100%, pokrenut WR, aktivnih=5
+[TA] radnik id=5 povezan (PID 515808)
+[TM] Q=100%, pokrenut WR, aktivnih=6
+[TA] radnik id=6 povezan (PID 572920)
+[TM] Q=100%, pokrenut WR, aktivnih=7
+[TA] radnik id=7 povezan (PID 505484)
+[TM] Q=100%, pokrenut WR, aktivnih=8
+[TA] radnik id=8 povezan (PID 579628)
+[TM] Q=100%, pokrenut WR, aktivnih=9
+[TA] radnik id=9 povezan (PID 574324)
+[TM] Q=100%, pokrenut WR, aktivnih=10
+[TA] radnik id=10 povezan (PID 576956)
+[TM] Q=100%, pokrenut WR, aktivnih=11
+[TA] radnik id=11 povezan (PID 573760)
+[TM] Q=100%, pokrenut WR, aktivnih=12
+[TA] radnik id=12 povezan (PID 498124)
+[TM] Q=100%, pokrenut WR, aktivnih=13
+[TA] radnik id=13 povezan (PID 574976)
+[TM] Q=100%, pokrenut WR, aktivnih=14
+[TA] radnik id=14 povezan (PID 580752)
+[TM] Q=100%, pokrenut WR, aktivnih=15
+[TA] radnik id=15 povezan (PID 581540)
+[TM] Q=100%, pokrenut WR, aktivnih=16
+[TA] radnik id=16 povezan (PID 580536)
+[TM] Q=100%, pokrenut WR, aktivnih=17
+[TA] radnik id=17 povezan (PID 574328)
+[TM] Q=100%, pokrenut WR, aktivnih=18
+[TA] radnik id=18 povezan (PID 577044)
+[TM] Q=100%, pokrenut WR, aktivnih=19
+[TA] radnik id=19 povezan (PID 580372)
+[TM] Q=85%, pokrenut WR, aktivnih=20
+[TA] radnik id=20 povezan (PID 581196)
+[TM] Q=100%, pokrenut WR, aktivnih=21
+[TA] radnik id=21 povezan (PID 572784)
+[TM] Q=100%, pokrenut WR, aktivnih=22
+[TA] radnik id=22 povezan (PID 576216)
+[TM] Q=100%, pokrenut WR, aktivnih=23
+[TA] radnik id=23 povezan (PID 576864)
+[TM] Q=100%, pokrenut WR, aktivnih=24
+[TA] radnik id=24 povezan (PID 580692)
+[TM] Q=100%, pokrenut WR, aktivnih=25
+[TA] radnik id=25 povezan (PID 578184)
+[TM] Q=100%, pokrenut WR, aktivnih=26
+[TA] radnik id=26 povezan (PID 576744)
+[TM] Q=100%, pokrenut WR, aktivnih=27
+[TA] radnik id=27 povezan (PID 577944)
+[TM] Q=100%, pokrenut WR, aktivnih=28
+[TA] radnik id=28 povezan (PID 574236)
+[TM] Q=100%, pokrenut WR, aktivnih=29
+[TA] radnik id=29 povezan (PID 575380)
+[TM] Q=100%, pokrenut WR, aktivnih=30
+[TA] radnik id=30 povezan (PID 504592)
+[TM] Q=100%, pokrenut WR, aktivnih=31
+[TA] radnik id=31 povezan (PID 580520)
+[TM] Q=100%, pokrenut WR, aktivnih=32
+[TA] radnik id=32 povezan (PID 578768)
+[TM] Q=100%, pokrenut WR, aktivnih=33
+[TA] radnik id=33 povezan (PID 580776)
+[TM] Q=95%, pokrenut WR, aktivnih=34
+[TA] radnik id=34 povezan (PID 581236)
+[TM] Q=100%, pokrenut WR, aktivnih=35
+[TA] radnik id=35 povezan (PID 573576)
+[TM] Q=100%, pokrenut WR, aktivnih=36
+[TA] radnik id=36 povezan (PID 578180)
+[TM] Q=100%, pokrenut WR, aktivnih=37
+[TA] radnik id=37 povezan (PID 504236)
+[TM] Q=100%, pokrenut WR, aktivnih=38
+[TA] radnik id=38 povezan (PID 576392)
+[TM] Q=100%, pokrenut WR, aktivnih=39
+[TA] radnik id=39 povezan (PID 576140)
+[TM] Q=100%, pokrenut WR, aktivnih=40
+[TA] radnik id=40 povezan (PID 573016)
+[TU] korisnik odjavljen (soket 324): veza zatvorena
+[TM] Q=0%, gasim WR id=40, aktivnih=39
+[LB] radnik id=40 ugasen, obradio 69 zahtjeva
+[TM] Q=0%, gasim WR id=32, aktivnih=38
+[LB] radnik id=32 ugasen, obradio 143 zahtjeva
+[TM] Q=0%, gasim WR id=23, aktivnih=37
+[LB] radnik id=23 ugasen, obradio 227 zahtjeva
+[TM] Q=0%, gasim WR id=11, aktivnih=36
+[LB] radnik id=11 ugasen, obradio 339 zahtjeva
+[TM] Q=0%, gasim WR id=6, aktivnih=35
+[LB] radnik id=6 ugasen, obradio 385 zahtjeva
+[TM] Q=0%, gasim WR id=27, aktivnih=34
+[LB] radnik id=27 ugasen, obradio 189 zahtjeva
+[TM] Q=0%, gasim WR id=19, aktivnih=33
+[LB] radnik id=19 ugasen, obradio 264 zahtjeva
+[TM] Q=0%, gasim WR id=16, aktivnih=32
+[LB] radnik id=16 ugasen, obradio 292 zahtjeva
+[TM] Q=0%, gasim WR id=28, aktivnih=31
+[LB] radnik id=28 ugasen, obradio 180 zahtjeva
+[TM] Q=0%, gasim WR id=10, aktivnih=30
+[LB] radnik id=10 ugasen, obradio 348 zahtjeva
+[TM] Q=0%, gasim WR id=3, aktivnih=29
+[LB] radnik id=3 ugasen, obradio 414 zahtjeva
+[TM] Q=0%, gasim WR id=7, aktivnih=28
+[LB] radnik id=7 ugasen, obradio 376 zahtjeva
+[TM] Q=0%, gasim WR id=36, aktivnih=27
+[LB] radnik id=36 ugasen, obradio 106 zahtjeva
+[TM] Q=0%, gasim WR id=20, aktivnih=26
+[LB] radnik id=20 ugasen, obradio 255 zahtjeva
+[TM] Q=0%, gasim WR id=31, aktivnih=25
+[LB] radnik id=31 ugasen, obradio 152 zahtjeva
+[TM] Q=0%, gasim WR id=22, aktivnih=24
+[LB] radnik id=22 ugasen, obradio 236 zahtjeva
+[TM] Q=0%, gasim WR id=17, aktivnih=23
+[LB] radnik id=17 ugasen, obradio 282 zahtjeva
+[TM] Q=0%, gasim WR id=9, aktivnih=22
+[LB] radnik id=9 ugasen, obradio 357 zahtjeva
+[TM] Q=0%, gasim WR id=2, aktivnih=21
+[LB] radnik id=2 ugasen, obradio 422 zahtjeva
+[TM] Q=0%, gasim WR id=38, aktivnih=20
+[LB] radnik id=38 ugasen, obradio 87 zahtjeva
+[TM] Q=0%, gasim WR id=15, aktivnih=19
+[LB] radnik id=15 ugasen, obradio 301 zahtjeva
+[TM] Q=0%, gasim WR id=33, aktivnih=18
+[LB] radnik id=33 ugasen, obradio 133 zahtjeva
+[TM] Q=0%, gasim WR id=30, aktivnih=17
+[LB] radnik id=30 ugasen, obradio 161 zahtjeva
+[TM] Q=0%, gasim WR id=29, aktivnih=16
+[LB] radnik id=29 ugasen, obradio 171 zahtjeva
+[TM] Q=0%, gasim WR id=25, aktivnih=15
+[LB] radnik id=25 ugasen, obradio 208 zahtjeva
+[TM] Q=0%, gasim WR id=12, aktivnih=14
+[LB] radnik id=12 ugasen, obradio 329 zahtjeva
+[TM] Q=0%, gasim WR id=5, aktivnih=13
+[LB] radnik id=5 ugasen, obradio 395 zahtjeva
+[TM] Q=0%, gasim WR id=1, aktivnih=12
+[LB] radnik id=1 ugasen, obradio 431 zahtjeva
+[TM] Q=0%, gasim WR id=39, aktivnih=11
+[LB] radnik id=39 ugasen, obradio 78 zahtjeva
+[TM] Q=0%, gasim WR id=24, aktivnih=10
+[LB] radnik id=24 ugasen, obradio 218 zahtjeva
+[TM] Q=0%, gasim WR id=21, aktivnih=9
+[LB] radnik id=21 ugasen, obradio 245 zahtjeva
+[TM] Q=0%, gasim WR id=14, aktivnih=8
+[LB] radnik id=14 ugasen, obradio 310 zahtjeva
+[TM] Q=0%, gasim WR id=8, aktivnih=7
+[LB] radnik id=8 ugasen, obradio 367 zahtjeva
+[TM] Q=0%, gasim WR id=35, aktivnih=6
+[LB] radnik id=35 ugasen, obradio 115 zahtjeva
+[TM] Q=0%, gasim WR id=34, aktivnih=5
+[LB] radnik id=34 ugasen, obradio 124 zahtjeva
+[TM] Q=0%, gasim WR id=4, aktivnih=4
+[LB] radnik id=4 ugasen, obradio 404 zahtjeva
+[TM] Q=0%, gasim WR id=37, aktivnih=3
+[LB] radnik id=37 ugasen, obradio 96 zahtjeva
+[TM] Q=0%, gasim WR id=26, aktivnih=2
+[LB] radnik id=26 ugasen, obradio 199 zahtjeva
+[TM] Q=0%, gasim WR id=18, aktivnih=1
+[LB] radnik id=18 ugasen, obradio 273 zahtjeva
+[LB] dovrsavam primljene zahtjeve (jos jedan Ctrl+C prekida odmah)
+[LB] gasenje...
+[LB] radnik id=13 ugasen, obradio 319 zahtjeva
+[LB] kraj: primljeno=10000, obradjeno=10000, izgubljeno=0, ostalo u Q=0
+[LB] curenje memorije: nema

@@ -1,0 +1,132 @@
+== mali_osnovni
+   LB.exe 
+   [UR 580184] poslato=20, primljeno=20/20, gresaka=0, trajanje=4.1 s -> OK
+   [OK] UR: svi odgovori ispravni
+   [OK] broj WR je cijelo vrijeme 1
+   [OK] Q je ispod 30%
+   [OK] Ctrl+C: LB zavrsio za 0.3 s, kod 0
+   [OK] nema curenja memorije
+   [OK] nema zaostalih WR procesa
+   primljeno=20, obradjeno=20, izgubljeno=0, ostalo u Q=0
+   [OK] primljeno == obradjeno == 20
+== mali_slucajne_dimenzije
+   LB.exe 
+   [UR 575152] poslato=50, primljeno=50/50, gresaka=0, trajanje=7.8 s -> OK
+   [OK] UR: svi odgovori ispravni
+   [OK] broj WR je cijelo vrijeme 1
+   [OK] Ctrl+C: LB zavrsio za 0.3 s, kod 0
+   [OK] nema curenja memorije
+   [OK] nema zaostalih WR procesa
+   primljeno=50, obradjeno=50, izgubljeno=0, ostalo u Q=0
+   [OK] primljeno == obradjeno == 50
+== mali_dva_korisnika
+   LB.exe 
+   [UR 578380] poslato=25, primljeno=25/25, gresaka=0, trajanje=7.8 s -> OK
+   [OK] UR: svi odgovori ispravni
+   [UR 581008] poslato=25, primljeno=25/25, gresaka=0, trajanje=7.8 s -> OK
+   [OK] UR: svi odgovori ispravni
+   [OK] broj WR je cijelo vrijeme 1
+   [OK] Ctrl+C: LB zavrsio za 0.3 s, kod 0
+   [OK] nema curenja memorije
+   [OK] nema zaostalih WR procesa
+   primljeno=50, obradjeno=50, izgubljeno=0, ostalo u Q=0
+   [OK] primljeno == obradjeno == 50
+== cetiri_radnika
+   LB.exe --wr 4 --interval 600000
+   [UR 531336] poslato=100, primljeno=100/100, gresaka=0, trajanje=5.6 s -> OK
+   [OK] UR: svi odgovori ispravni
+   [UR 581392] poslato=100, primljeno=100/100, gresaka=0, trajanje=4.9 s -> OK
+   [OK] UR: svi odgovori ispravni
+   [OK] Ctrl+C: LB zavrsio za 0.3 s, kod 0
+   [OK] nema curenja memorije
+   [OK] nema zaostalih WR procesa
+   primljeno=200, obradjeno=200, izgubljeno=0, ostalo u Q=0
+   [OK] primljeno == obradjeno == 200
+   [OK] radila su sva 4 radnika: [50, 51, 50, 49]
+== pragovi
+   LB.exe --wr 3 --ne-salji
+   [OK] Q je u [30, 80]% tokom slanja: 65-65%, 13 mjerenja
+   [OK] broj WR se nije mijenjao (3)
+   [OK] Ctrl+C: LB zavrsio za 0.4 s, kod 0
+   [OK] nema curenja memorije
+   [OK] nema zaostalih WR procesa
+   primljeno=373, obradjeno=373, izgubljeno=0, ostalo u Q=0
+   [OK] primljeno == obradjeno == 373
+== los_ulaz
+   LB.exe 
+   [OK] dimenzije 0x10: veza zatvorena
+   [OK] dimenzije 10x-5: veza zatvorena
+   [OK] dimenzije 1001x10: veza zatvorena
+   [OK] dimenzije 2147483647x2147483647: veza zatvorena
+   [OK] granice 1x1 i 1000x1000 rade
+   [OK] nepoznat radnik odbijen
+   [UR 572640] poslato=10, primljeno=10/10, gresaka=0, trajanje=6.0 s -> OK
+   [OK] UR: svi odgovori ispravni
+   [OK] nedovrsena poruka: veza zatvorena
+   [OK] druga instanca LB-a odbijena
+   [OK] Ctrl+C: LB zavrsio za 0.3 s, kod 0
+   [OK] nema curenja memorije
+   [OK] nema zaostalih WR procesa
+   primljeno=17, obradjeno=17, izgubljeno=0, ostalo u Q=0
+   [OK] primljeno == obradjeno
+== korisnik_ne_cita
+   LB.exe --obrada 10 --wr 2 --interval 600000
+   [OK] drugi korisnik dobio sliku
+   [OK] cekao je 0.02 s
+   [OK] za to vrijeme prvi i dalje zadrzava svog radnika
+   [UR 579468] poslato=10, primljeno=10/10, gresaka=0, trajanje=0.1 s -> OK
+   [OK] UR: svi odgovori ispravni
+   [OK] Ctrl+C: LB zavrsio za 0.3 s, kod 0
+   [OK] nema curenja memorije
+   [OK] nema zaostalih WR procesa
+   primljeno=13, obradjeno=13, izgubljeno=0, ostalo u Q=0
+   [OK] primljeno == obradjeno
+== pad_radnika
+   LB.exe --obrada 500
+   [OK] sva tri odgovora stigla, istim redom
+   [OK] zahtjev palog radnika vracen u red
+   [OK] Ctrl+C: LB zavrsio za 0.3 s, kod 0
+   [OK] nema curenja memorije
+   [OK] nema zaostalih WR procesa
+   primljeno=3, obradjeno=3, izgubljeno=0, ostalo u Q=0
+   [OK] primljeno == obradjeno, nista izgubljeno
+== zahtjev_obara_radnike
+   LB.exe --obrada 1500 --interval 200
+   [OK] korisniku je zatvorena veza, ne ceka zauvijek
+   [OK] odbacivanje je zapisano
+   [UR 580612] poslato=1, primljeno=1/1, gresaka=0, trajanje=1.6 s -> OK
+   [OK] UR: svi odgovori ispravni
+   [OK] Ctrl+C: LB zavrsio za 0.4 s, kod 0
+   [OK] nema curenja memorije
+   [OK] nema zaostalih WR procesa
+   primljeno=2, obradjeno=1, izgubljeno=1, ostalo u Q=0
+   [OK] obradjeno + izgubljeno == primljeno
+== gasenje_dovrsava
+   LB.exe --obrada 400 --ne-salji --interval 200
+   [OK] Q je pun u trenutku gasenja
+   [OK] Ctrl+C: LB zavrsio za 1.7 s, kod 0
+   [OK] nema curenja memorije
+   [OK] nema zaostalih WR procesa
+   primljeno=40, obradjeno=40, izgubljeno=0, ostalo u Q=0
+   [OK] svi primljeni zahtjevi su dovrseni
+== gasenje_odmah
+   LB.exe --obrada 2000 --ne-salji
+   [OK] poslije prvog Ctrl+C LB dovrsava posao
+   [OK] Ctrl+C: LB zavrsio za 1.2 s, kod 0
+   [OK] nema curenja memorije
+   [OK] nema zaostalih WR procesa
+   primljeno=21, obradjeno=0, izgubljeno=1, ostalo u Q=20
+   [OK] prekinuto odmah, svi zahtjevi evidentirani
+
+REZIME
+  mali_osnovni                 PROSAO    4.9 s
+  mali_slucajne_dimenzije      PROSAO    8.6 s
+  mali_dva_korisnika           PROSAO    8.6 s
+  cetiri_radnika               PROSAO    6.4 s
+  pragovi                      PROSAO   16.9 s
+  los_ulaz                     PROSAO    7.5 s
+  korisnik_ne_cita             PROSAO    3.0 s
+  pad_radnika                  PROSAO    3.3 s
+  zahtjev_obara_radnike        PROSAO    4.2 s
+  gasenje_dovrsava             PROSAO    3.6 s
+  gasenje_odmah                PROSAO    2.4 s

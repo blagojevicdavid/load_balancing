@@ -1,0 +1,8 @@
+bin/
+obj/
+.vs/
+*.user
+*.obj
+*.pdb
+__pycache__/
+/lb_log.csv

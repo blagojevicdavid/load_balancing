@@ -1,0 +1,18 @@
+[LB] radi na portu 5059: PV=20, maxWR=40, interval=600000 ms, obrada=100 ms
+[LB] Ctrl+C za kraj
+[TA] radnik id=1 povezan (PID 575460)
+[TA] radnik id=2 povezan (PID 576744)
+[TA] radnik id=3 povezan (PID 578864)
+[TA] radnik id=4 povezan (PID 576508)
+[TU] korisnik povezan (soket 380)
+[TU] korisnik povezan (soket 404)
+[TU] korisnik odjavljen (soket 380): veza zatvorena
+[TU] korisnik odjavljen (soket 404): veza zatvorena
+[LB] dovrsavam primljene zahtjeve (jos jedan Ctrl+C prekida odmah)
+[LB] gasenje...
+[LB] radnik id=1 ugasen, obradio 50 zahtjeva
+[LB] radnik id=2 ugasen, obradio 51 zahtjeva
+[LB] radnik id=3 ugasen, obradio 50 zahtjeva
+[LB] radnik id=4 ugasen, obradio 49 zahtjeva
+[LB] kraj: primljeno=200, obradjeno=200, izgubljeno=0, ostalo u Q=0
+[LB] curenje memorije: nema

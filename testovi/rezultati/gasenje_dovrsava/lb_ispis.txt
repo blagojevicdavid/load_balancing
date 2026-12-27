@@ -1,0 +1,35 @@
+[LB] radi na portu 5059: PV=20, maxWR=40, interval=200 ms, obrada=400 ms, bez slanja slika
+[LB] Ctrl+C za kraj
+[TA] radnik id=1 povezan (PID 577040)
+[TU] korisnik povezan (soket 288)
+[TM] Q=100%, pokrenut WR, aktivnih=2
+[TA] radnik id=2 povezan (PID 571668)
+[TM] Q=100%, pokrenut WR, aktivnih=3
+[TA] radnik id=3 povezan (PID 574576)
+[TM] Q=100%, pokrenut WR, aktivnih=4
+[TA] radnik id=4 povezan (PID 531336)
+[TM] Q=100%, pokrenut WR, aktivnih=5
+[TA] radnik id=5 povezan (PID 577120)
+[TM] Q=100%, pokrenut WR, aktivnih=6
+[TA] radnik id=6 povezan (PID 575688)
+[TM] Q=100%, pokrenut WR, aktivnih=7
+[TA] radnik id=7 povezan (PID 502556)
+[TM] Q=100%, pokrenut WR, aktivnih=8
+[TA] radnik id=8 povezan (PID 579640)
+[LB] dovrsavam primljene zahtjeve (jos jedan Ctrl+C prekida odmah)
+[TM] Q=95%, pokrenut WR, aktivnih=9
+[TA] radnik id=9 povezan (PID 573888)
+[TM] Q=0%, gasim WR id=9, aktivnih=8
+[LB] radnik id=9 ugasen, obradio 2 zahtjeva
+[TM] Q=0%, gasim WR id=3, aktivnih=7
+[LB] radnik id=3 ugasen, obradio 6 zahtjeva
+[LB] gasenje...
+[LB] radnik id=7 ugasen, obradio 4 zahtjeva
+[LB] radnik id=4 ugasen, obradio 5 zahtjeva
+[LB] radnik id=2 ugasen, obradio 6 zahtjeva
+[LB] radnik id=1 ugasen, obradio 6 zahtjeva
+[LB] radnik id=5 ugasen, obradio 4 zahtjeva
+[LB] radnik id=8 ugasen, obradio 3 zahtjeva
+[LB] radnik id=6 ugasen, obradio 4 zahtjeva
+[LB] kraj: primljeno=40, obradjeno=40, izgubljeno=0, ostalo u Q=0
+[LB] curenje memorije: nema
